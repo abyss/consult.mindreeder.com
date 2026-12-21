@@ -351,7 +351,23 @@ button.btn-primary {
    ========================================================= */
 .about { padding: var(--section-pad) 0; }
 
-.about-inner { max-width: 800px; }
+.about-inner {
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: 14rem 1fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.about-photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid rgba(201, 168, 76, 0.35);
+  box-shadow: 0 0 30px rgba(201, 168, 76, 0.15);
+}
 
 .about h2 {
   font-family: var(--font-heading);
@@ -735,6 +751,9 @@ button.btn-primary {
   .hero-inner { padding-top: 7rem; }
 
   .services-grid { grid-template-columns: 1fr; }
+
+  .about-inner { grid-template-columns: 1fr; gap: 2rem; }
+  .about-photo { width: 10rem; }
 
   .btn-ghost { margin-left: 0; margin-top: 1rem; display: block; text-align: center; }
 
