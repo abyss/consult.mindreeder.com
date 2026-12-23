@@ -1,5 +1,5 @@
 baseURL = "https://consult.mindreeder.com/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Mindreeder Consulting"
 
 disableKinds = ["taxonomy", "term", "RSS", "sitemap", "robotsTXT"]
