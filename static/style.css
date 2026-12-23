@@ -849,3 +849,13 @@ button.btn-primary {
   color: var(--color-text-muted);
   opacity: 0.4;
 }
+
+/* =========================================================
+   Reduced Motion
+   ========================================================= */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  /* .nav-cta has its own !important transition, so name it here */
+  *, *::before, *::after, .nav-cta { animation: none !important; transition: none !important; }
+  .anim-fade-up, .reveal { opacity: 1; transform: none; }
+}
