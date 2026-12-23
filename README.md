@@ -30,17 +30,23 @@ items:
     url: "https://instagram.com/username"
 ```
 
-`name` is the [Simple Icons](https://simpleicons.org/) slug. The build downloads the icon from jsDelivr, so it needs network access.
+`name` is the file name of an SVG in `assets/icons/`. To add a link, also add its icon there, from [Simple Icons](https://simpleicons.org/). A link with no icon file shows nothing, and the build gives no error.
+
+## Link preview image
+
+`static/og-image.png` comes from `design/og-preview.html`, which holds its own copy of the headline and subheading. After you change either file or that text, run `task og-image`.
 
 ## Commands
 
-You need [Hugo](https://gohugo.io/) 0.158 or later and [Task](https://taskfile.dev/).
+You need [Hugo](https://gohugo.io/) 0.158 or later and [Task](https://taskfile.dev/). `task og-image` also needs `playwright-cli` and `python3`.
 
 | Command | Does |
 |---|---|
 | `task` | List the tasks |
-| `task serve` | Start the Hugo dev server, with drafts |
-| `hugo --minify` | Build into `public/` |
+| `task dev` | Start the Hugo dev server on port 8000, with drafts |
+| `task build` | Build into `public/` |
+| `task clean` | Remove build output and caches |
+| `task og-image` | Regenerate the link preview image |
 
 ## Deploy
 
