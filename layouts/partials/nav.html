@@ -73,7 +73,15 @@
   }
 
   toggle.addEventListener('click', openMenu);
-  close.addEventListener('click', closeMenu);
+  function dismissMenu() {
+    closeMenu();
+    toggle.focus();
+  }
+
+  close.addEventListener('click', dismissMenu);
+  document.addEventListener('keydown', function(e) {
+    if (open && e.key === 'Escape') dismissMenu();
+  });
 
   menu.querySelectorAll('a').forEach(function(link) {
     link.addEventListener('click', closeMenu);
