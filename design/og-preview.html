@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Link preview image</title>
+<!-- Headings fall back to Georgia, as on the site: Google Fonts has no "Cormorant Garant" -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  #canvas {
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 90px;
+    background: #0f0f0f;
+    color: #e8e8e8;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  .watermark {
+    position: absolute;
+    right: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+    font: 420px/1 'Cormorant Garant', Georgia, serif;
+    color: rgba(201, 168, 76, 0.09);
+  }
+  .brand {
+    position: relative;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #c9a84c;
+    margin-bottom: 36px;
+  }
+  h1 {
+    position: relative;
+    max-width: 920px;
+    text-wrap: balance;
+    font: 700 92px/1.1 'Cormorant Garant', Georgia, serif;
+    margin-bottom: 36px;
+  }
+  p {
+    position: relative;
+    max-width: 800px;
+    text-wrap: balance;
+    font-size: 30px;
+    line-height: 1.6;
+    color: #888;
+  }
+</style>
+</head>
+<body>
+<div id="canvas">
+  <div class="watermark" aria-hidden="true">♣</div>
+  <div class="brand">♣ Mindreeder Consulting</div>
+  <h1>Technical Consulting for the Modern Performer</h1>
+  <p>Online presence and technical support for your effects — from a magician who actually performs.</p>
+</div>
+</body>
+</html>
